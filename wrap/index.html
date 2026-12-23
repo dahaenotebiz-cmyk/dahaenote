@@ -72,7 +72,7 @@ x.font='900 40px "Noto Sans KR"';var y=640;items.forEach(function(it){x.fillStyl
 x.fillStyle='#fff';rr(x,80,1100,920,150,30);x.fill();x.strokeStyle='#C9DBF0';x.lineWidth=3;x.stroke();
 x.fillStyle='#16324F';x.font='700 34px "Noto Sans KR"';var msg=r>=15?'잘 버틴 1년이에요. 내년엔 매달 이 숫자를 보세요.':r>=5?'남긴 했어요. 새는 곳 하나만 찾아도 달라져요.':'숫자부터 같이 보면 길이 보여요.';x.fillText(msg,120,1165);
 x.fillStyle='#7C90A6';x.font='500 28px "Noto Sans KR"';x.fillText('100원 기준 · 세금 계산이 아닌 경영 숫자예요',120,1215);
-x.fillStyle='#2F6FD0';x.font='900 30px "Noto Sans KR"';x.fillText('dahaenote.com/wrap',80,1315);x.fillStyle='#7C90A6';x.font='500 26px "Noto Sans KR"';var s2='다해노트 · 매달 장부 150곳 마감하는 과장';x.fillText(s2,1000-x.measureText(s2).width,1315);
+x.fillStyle='#2F6FD0';x.font='900 30px "Noto Sans KR"';x.fillText('dahaenote.com/wrap',80,1315);x.fillStyle='#7C90A6';x.font='500 26px "Noto Sans KR"';var s2='다해노트 · 실무 7년차 세무법인 과장';x.fillText(s2,1000-x.measureText(s2).width,1315);
 $('img').src=c.toDataURL('image/png')}
 $('dl').onclick=function(){var a=document.createElement('a');a.href=$('cv').toDataURL('image/png');a.download='2026_우리가게_숫자결산.png';a.click();try{gtag('event','file_download',{file:'wrap_card'})}catch(e){}};
 $('sh').onclick=function(){$('cv').toBlob(function(b){var f=new File([b],'2026_숫자결산.png',{type:'image/png'});if(navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f],title:'우리 가게 2026 숫자 결산',text:'나도 만들어 보기 → dahaenote.com/wrap'})}else{$('dl').click()}})};
